@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pete Turnbull — Senior Game Software Engineer</title>
+<meta name="description" content="Game engineering portfolio of Pete Turnbull, Melbourne-based Unity and C# developer. Crab God, HellSign, Aether &amp; Iron and mobile games.">
+<link rel="icon" href="pad.svg">
+<style>
+@font-face{font-family:Inter;src:url(inter.woff2);font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}
+body{margin:auto;width:min(1120px,89%);background:#fafaf7;color:#15272b;font:16px/1.55 Inter,Arial,sans-serif;--green:#08776b;--rule:1px solid #d9dfdb}
+a{color:inherit;text-decoration:none}a:hover,a:focus-visible{color:var(--green);text-decoration:underline;text-underline-offset:4px}
+header,nav,footer,footer div,.mail,.loc,h3{display:flex;align-items:center}
+header,footer,h3{justify-content:space-between}
+header{height:84px}nav,footer div{gap:32px;font-size:15px;font-weight:550}
+.mail{gap:9px;background:var(--green);color:white;padding:9px 17px;border-radius:7px}
+.mail:hover,.mail:focus-visible{background:#115950;color:white;text-decoration:none}
+svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.intro{background:url(scene.svg) right bottom / 58% auto no-repeat;padding:50px 0 58px;border-bottom:var(--rule)}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(52px,6.1vw,82px);line-height:1.08;letter-spacing:-.065em;font-weight:760}
+h1 span{color:var(--green)}
+.role{margin:12px 0 10px;font-size:clamp(18px,1.85vw,24px);font-weight:520;letter-spacing:-.035em}
+.loc{gap:6px;font-size:15px;color:#566465}.loc svg{color:var(--green)}
+section{padding-top:44px}
+h2{font-size:30px;font-weight:720;letter-spacing:-.045em;margin-bottom:23px;line-height:1.25}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.cover{width:100%;aspect-ratio:616/353;display:block;border-radius:10px}
+h3{font-size:23px;line-height:1.25;letter-spacing:-.035em;margin:17px 0 5px}
+h3 svg{flex-shrink:0;width:22px;height:22px;color:var(--green)}
+article p,.skill p{color:#526062;font-size:15px;line-height:1.6;margin-top:9px}
+b{font-size:15px;font-weight:610;color:var(--green)}
+.mobile{margin-top:42px;padding:32px 0 36px;border-top:var(--rule);border-bottom:var(--rule)}
+.mobile h2{font-size:23px;margin-bottom:18px}
+.mobile h3{font-size:19px;margin-top:0}
+.skill{row-gap:24px}.skill strong{letter-spacing:-.02em}.skill p{margin-top:4px}
+footer{border-top:var(--rule);margin-top:48px;padding:28px 0 40px;font-weight:650;gap:14px;flex-wrap:wrap}
+@media(max-width:950px){.grid{gap:19px}.intro{background-size:53%}h3{font-size:20px}}
+@media(max-width:740px){
+header{height:70px}header img{width:35px}nav,footer div{gap:18px;font-size:14px}.mail{padding:7px 12px}
+.intro{padding:32px 0 26vw;background-size:91%}h1{font-size:clamp(37px,11.5vw,64px)}.role{font-size:clamp(16px,4.6vw,22px);margin:9px 0 6px}.loc{font-size:14px}
+.grid{grid-template-columns:1fr;gap:30px}.skill{gap:18px}section{padding-top:32px}h2{font-size:26px;margin-bottom:18px}h3{margin-top:14px;font-size:22px}
+footer{flex-direction:column;align-items:flex-start}footer div{flex-wrap:wrap}
+}
+#games .grid{row-gap:38px}
+</style>
+<header><img src="pad.svg" alt="" width="44"><nav><a href="#games">Games</a><a href="#skills">Skills</a><a class="mail" href="mailto:peteskyking@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Contact</a></nav></header>
+<main>
+<div class="intro"><h1>Pete Turnbull<span>.</span></h1>
+<p class="role">Senior Game Software Engineer</p>
+<p class="loc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg>Melbourne, Australia</p></div>
+<section id="games"><h2>Games on Steam</h2><div class="grid">
+<article><a href="https://store.steampowered.com/app/1836560/Aether_Iron/" aria-label="Aether &amp; Iron on Steam"><img class="cover" src="1836560.jpg" alt=""><h3>Aether &amp; Iron<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></h3></a><b>Technical Systems Lead</b><p>I built Unity tools that let writers connect branching dialogue to gameplay events and manage localised text and character data.</p></article>
+<article><a href="https://store.steampowered.com/app/606500/HellSign/" aria-label="HellSign on Steam"><img class="cover" src="606500.jpg" alt=""><h3>HellSign<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></h3></a><b>Co-founder &amp; Lead Developer</b><p>I co-founded Ballistic Interactive and built the progression and world interaction systems for this action RPG. HellSign sold over 75,000 copies.</p></article>
+<article><a href="https://store.steampowered.com/app/2289390/Crab_God/" aria-label="Crab God on Steam"><img class="cover" src="2289390.jpg" alt=""><h3>Crab God<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></h3></a><b>Lead Engineer</b><p>I designed the gameplay architecture for this underwater strategy game and led engineering through its Steam launch.</p></article>
+<article><a href="https://store.steampowered.com/app/4216290/Rusthaven/" aria-label="Rusthaven on Steam"><img class="cover" src="4216290.jpg" alt=""><h3>Rusthaven<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></h3></a><b>Cosy management</b><p>Fly a solar-powered skyship across an abandoned planet, repair stranded robots and build them a sanctuary.</p></article>
+<article><a href="https://store.steampowered.com/app/4946780/Oaks_vs_Orcs/" aria-label="Oaks vs Orcs on Steam"><img class="cover" src="4946780.jpg" alt=""><h3>Oaks vs Orcs<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></h3></a><b>Roguelike kingdom builder</b><p>Draft cards to grow a plant army and redirect rivers to strengthen your defences before the orcs attack.</p></article>
+<article><a href="https://store.steampowered.com/app/1622560/Interplanetary_Gardener/" aria-label="Interplanetary Gardener on Steam"><img class="cover" src="1622560.jpg" alt=""><h3>Interplanetary Gardener<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></h3></a><b>Sci-fi simulation</b><p>Mow lawns on alien planets and spend your earnings on gear that can withstand extreme climates.</p></article>
+<article><a href="https://store.steampowered.com/app/5245690/BRO_DONT_DROP_IT/" aria-label="BRO, DON’T DROP IT! on Steam"><img class="cover" src="5245690.jpg" alt=""><h3>BRO, DON’T DROP IT!<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></h3></a><b>Solo or co-op sports</b><p>Throw and catch a flying disc across nine holes. One missed catch ends the run.</p></article>
+<article><a href="https://store.steampowered.com/app/3189660/SUPER_MARKET/" aria-label="SUPER MARKET on Steam"><img class="cover" src="3189660.jpg" alt=""><h3>SUPER MARKET<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></h3></a><b>Multiplayer party game</b><p>Race friends to finish your shopping list. Use superpowers and throw groceries to slow them down.</p></article>
+</div></section>
+<section class="mobile"><h2>Mobile games</h2><div class="grid">
+<article><h3>Chief Puzzle Officer</h3><b>Lead Front-End Developer</b><p>I led Unity front-end development for a multiplayer match-3 RPG, building gameplay features and player interactions.</p></article>
+<article><h3>Junglee Teenpatti</h3><b>Lead UI Developer</b><p>I worked with UX designers and engineers to build the interface for live multiplayer card games.</p></article>
+<article><h3>Junglee Rummy</h3><b>Lead UI Developer</b><p>I led UI development. Across both Junglee games, my optimisations cut load times and improved UI responsiveness by 30%.</p></article>
+</div></section>
+<section id="skills"><h2>Skills</h2><div class="grid skill">
+<div><strong>Unity &amp; C#</strong><p>Gameplay programming, physics, UI, procedural generation, Shader Graph, DOTS/ECS, Unity editor tools</p></div>
+<div><strong>Systems architecture</strong><p>Component-based design, dependency injection, event-driven systems, async/await, REST APIs</p></div>
+<div><strong>Multiplayer</strong><p>Client-server architecture, real-time synchronisation, matchmaking, lobbies, relay services</p></div>
+<div><strong>Performance</strong><p>CPU and GPU profiling, memory management, rendering and load-time optimisation</p></div>
+<div><strong>CI/CD &amp; automation</strong><p>Build pipelines with Jenkins and Unity Cloud Build, automated UI tests with Selenium, and unit testing</p></div>
+<div><strong>Technical leadership</strong><p>Technical direction, mentoring, code reviews, Git workflows and release planning</p></div>
+</div></section>
+</main>
+<footer>Pete Turnbull<div><a href="mailto:peteskyking@gmail.com">peteskyking@gmail.com</a><a href="https://www.linkedin.com/in/pete-turnbull-619919255/">LinkedIn <svg style="vertical-align:middle" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></footer>
+</html>
