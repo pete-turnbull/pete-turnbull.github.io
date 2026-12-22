@@ -9,7 +9,7 @@ Senior game software engineer based in Melbourne, Australia. I build games in Un
 | Project | What to look for | Start reading |
 | --- | --- | --- |
 | [HellSign](https://github.com/pete-turnbull/hellsign-room-placement) | How I fit rooms together using the walls and floor panels in Unity prefabs. | [PositionRelativeTo](https://github.com/pete-turnbull/hellsign-room-placement/blob/main/ProceduralGenerationExtensions.cs#L11) |
-| [Battlechess](https://github.com/pete-turnbull/battlechess-board-effects) | How a single move can push an enemy pawn into promotion on its opponent’s turn. | [DoMove](https://github.com/pete-turnbull/battlechess-board-effects/blob/main/BoardInfoData.cs#L26) |
-| [Unity component binding](https://github.com/pete-turnbull/unity-component-binding) | How a script finds the right component when a prefab has several of the same type. | [Bind](https://github.com/pete-turnbull/unity-component-binding/blob/main/Runtime/IdentifierBinder.cs#L20) |
+| [Battlechess](https://github.com/pete-turnbull/battlechess-board-effects) | How a single move can push an enemy pawn into promotion on its opponent’s turn. | [DoMove](https://github.com/pete-turnbull/battlechess-board-effects/blob/main/BoardInfoData.cs#L40) |
+| [Unity component binding](https://github.com/pete-turnbull/unity-component-binding) | How a script finds the right component when a prefab has several of the same type. | [Bind](https://github.com/pete-turnbull/unity-component-binding/blob/main/Runtime/IdentifierBinder.cs#L21) |
 
 The game repositories contain selected source files from larger Unity projects. The component binder can be tried in a separate Unity project.
